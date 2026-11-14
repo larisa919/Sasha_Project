@@ -1,10 +1,32 @@
 import wrap,time
 wrap.world.create_world(1000,650)
+x1=123
+y1=67
+wrap.sprite.add('pacman',x1,y1,'enemy_blue_down1')
+wrap.sprite.add_text('о я тут один ',x1,y1-50,text_color=[30,250,100])
+time.sleep(1.5)
+wrap.sprite.hide(1)
+x2=670
+y2=67
+wrap.sprite.add('pacman',x2,y2,'enemy_pink_down1')
+wrap.sprite.add_text('привет ',x2,y2-50,text_color=[30,250,100])
+time.sleep(0.5)
 
+wrap.sprite.add_text('привет ',x1,y1-50,text_color=[30,250,100])
 
 
+x3=400
+y3=500
+time.sleep(0.5)
 
+wrap.sprite.add('pacman',x3,y3,'enemy_yellow_down1')
+wrap.sprite.add_text('привет ',x3,y3-100,text_color=[30,250,100])
+time.sleep(0.5)
 
+wrap.sprite.add_text('как давно не виделись ',x3,y3-50,text_color=[30,250,100])
+x4=650
+y4=600
+wrap.sprite.add('pacman',x4,y4,'player2')
 
 
 
@@ -997,7 +1019,6 @@ wrap.world.create_world(1000,650)
 
 
 
-time.sleep(100000000000000000000000000)
 
 
 
