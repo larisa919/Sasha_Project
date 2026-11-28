@@ -8,10 +8,20 @@ u=wrap.sprite.get_x(e3)
 print(u)
 y=wrap.sprite.get_y(e3)
 print(y)
+wrap.actions.set_angle_to_point(q1,u,y)
 wrap.actions.move_to(q1,u,y)
 wrap.actions.set_size(e3,0,0)
+r4=wrap.sprite.add("pacman",random.randint(u-100 , u+100\
+                                          ),y-100,"enemy_ill_white1")
+wrap.actions.set_size(r4,100,150)
+wrap.sprite.add_text("попался хахахахапха",u,y-200,text_color=[12,123,12])
 
-
-
-
-
+n=wrap.sprite.get_x(r4)
+print(n)
+l=wrap.sprite.get_y(r4)
+print(l)
+wrap.sprite.set_angle_to_point(q1,n,l)
+t5=wrap.sprite.get_angle(q1)
+print(t5)
+wrap.actions.set_angle(q1,t5+100+30+40+5+5)
+wrap.actions.move_at_angle_dir(q1,10-8+3+90+3+2)
