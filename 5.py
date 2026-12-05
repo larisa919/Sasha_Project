@@ -24,7 +24,7 @@ c=int(q1)
 q2=input("угадайте Y MOHETKИ")
 u=int(q2)
 wrap.actions.move_to(mario,c,u)
-wrap.sprite.show(monetka)
+wrap.sprite.show(monetka)1
 
 
 
