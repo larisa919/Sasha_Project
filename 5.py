@@ -1,7 +1,7 @@
 
 import wrap,time,random,math
 
-x=random.randint(1,900)
+x=random.randint(1,550)
 y=random.randint(90,550)
 wrap.world.create_world(650,650,0,40)
 mario=wrap.sprite.add("mario-1-big",50,50,"stand")
@@ -14,8 +14,6 @@ wrap.actions.set_angle_to_point(mario, x, y)
 
 g=math.dist([50,50],[x,y])
 r=int(g)
-o=str(r)
-wrap.sprite.add_text(o,80,50,text_color=[123,65,67])
 
 
 q1=input("угадайте х MOHETKИ")
