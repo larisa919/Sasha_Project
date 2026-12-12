@@ -1,9 +1,15 @@
 import wrap,time,random
 wrap.world.create_world(1000,650)
-q1=wrap.sprite.add('pacman',random .randint(1,1000),random .randint(1,200),'enemy_blue_up1')
-q2=wrap.sprite.add('mario-items',344,345,'vine1')
-wrap.sprite.move(344,345)
+x=random.randint(1,600)
 
+y=random.randint(1,600)
+q1=wrap.sprite.add('pacman',random .randint(1,600),random .randint(1,200),'enemy_blue_up1')
+q2=wrap.sprite.add('mario-items',x,y,'vine1')
+
+
+if q1 x
+wrap.actions.move_to(q1,x,wrap.sprite.get_y(q1))
+wrap.actions.move_to(q1,x,y)
 
 
 
