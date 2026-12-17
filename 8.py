@@ -4,15 +4,25 @@ x=random.randint(1,600)
 
 y=random.randint(1,600)
 q1=wrap.sprite.add('pacman',random .randint(1,600),random .randint(1,200),'enemy_blue_up1')
+w=wrap.sprite.get_x(q1)
+
+l=wrap.sprite.get_y(q1)
 q2=wrap.sprite.add('mario-items',x,y,'vine1')
 
+if  x>w:
+    wrap.sprite.set_costume(q1, "enemy_blue_right1")
+else:
+    wrap.sprite.set_costume(q1, "enemy_blue_left1")
 
-if q1 x
 wrap.actions.move_to(q1,x,wrap.sprite.get_y(q1))
+
+
+
+if  y>l:
+    wrap.sprite.set_costume(q1, "enemy_blue_down1")
+else:
+    wrap.sprite.set_costume(q1, "enemy_blue_up1")
 wrap.actions.move_to(q1,x,y)
-
-
-
 
 
 
